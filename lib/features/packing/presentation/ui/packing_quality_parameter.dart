@@ -18,6 +18,7 @@ import 'package:nuevosol/widgets/app_spacer.dart';
 import 'package:nuevosol/widgets/buttons/app_btn.dart';
 import 'package:nuevosol/widgets/dailogs/app_dialogs.dart';
 import 'package:nuevosol/widgets/loading_indicator.dart';
+import 'package:nuevosol/widgets/mobile_scanner_page.dart';
 import 'package:nuevosol/widgets/title_status_app_bar.dart';
 import 'package:path/path.dart' as p;
 import 'package:path_provider/path_provider.dart';
@@ -767,9 +768,9 @@ class _PackingQualityParameterScrnState
       context,
       MaterialPageRoute(
         builder:
-            (context) => const SimpleBarcodeScannerPage(
-              scanType: ScanType.barcode,
-              appBarTitle: 'Scan Instrument No',
+            (context) => const MobileQrScannerScreen(
+              // scanType: ScanType.barcode,
+              // appBarTitle: 'Scan Instrument No',
             ),
       ),
     );

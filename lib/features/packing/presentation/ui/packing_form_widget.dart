@@ -15,6 +15,7 @@ import 'package:nuevosol/widgets/app_spacer.dart';
 import 'package:nuevosol/widgets/buttons/app_btn.dart';
 import 'package:nuevosol/widgets/input_filed.dart';
 import 'package:nuevosol/widgets/inputs/app_dropdown_widget.dart';
+import 'package:nuevosol/widgets/mobile_scanner_page.dart';
 import 'package:nuevosol/widgets/multi_dropdown.dart';
 import 'package:nuevosol/widgets/spaced_column.dart';
 import 'package:simple_barcode_scanner/simple_barcode_scanner.dart';
@@ -115,10 +116,10 @@ class _PackingFormWidgetState extends State<PackingFormWidget> {
                       context,
                       MaterialPageRoute(
                         builder:
-                            (context) => const SimpleBarcodeScannerPage(
-                              scanType: ScanType.barcode,
-                              appBarTitle: 'Scan Machine No',
-                              isShowFlashIcon: true,
+                            (context) => const MobileQrScannerScreen(
+                              // scanType: ScanType.barcode,
+                              // appBarTitle: 'Scan Machine No',
+                              // isShowFlashIcon: true,
                             ),
                       ),
                     );

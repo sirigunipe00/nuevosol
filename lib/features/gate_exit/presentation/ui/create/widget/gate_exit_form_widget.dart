@@ -14,8 +14,9 @@ import 'package:nuevosol/widgets/inputs/app_dropdown_widget.dart';
 import 'package:nuevosol/widgets/inputs/date_selection_field.dart';
 import 'package:nuevosol/widgets/inputs/image_selection_widget1.dart';
 import 'package:nuevosol/widgets/inputs/time_picker.dart';
+import 'package:nuevosol/widgets/mobile_scanner_page.dart';
 import 'package:nuevosol/widgets/spaced_column.dart';
-import 'package:simple_barcode_scanner/simple_barcode_scanner.dart';
+// import 'package:simple_barcode_scanner/simple_barcode_scanner.dart';
 
 class GateExitFormWidget extends StatefulWidget {
   const GateExitFormWidget({super.key});
@@ -156,10 +157,10 @@ class _GateExitFormWidgetState extends State<GateExitFormWidget> {
                       context,
                       MaterialPageRoute(
                         builder:
-                            (context) => const SimpleBarcodeScannerPage(
-                              scanType: ScanType.qr,
-                              appBarTitle: 'Scan IRN QR',
-                              isShowFlashIcon: true,
+                            (context) => const MobileQrScannerScreen(
+                              // scanType: ScanType.qr,
+                              // appBarTitle: 'Scan IRN QR',
+                              // isShowFlashIcon: true,
                             ),
                       ),
                     );
